@@ -1,0 +1,384 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+body{
+  background-color: #0B1120;
+  color: #f1f5f9;
+  margin:0;
+  padding:0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Hide default browser scrollbars globally */
+::-webkit-scrollbar {
+  display: none;
+}
+
+* {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Light mode theme overrides */
+body.light-mode {
+  background-color: #FFF6F3 !important; /* Soft, pleasant light peach background */
+  color: #111827 !important;
+}
+
+/* Background overrides */
+body.light-mode .bg-\[\#0B1120\] { background-color: #FFF6F3 !important; }
+body.light-mode .bg-\[\#0B1120\]\/85 { background-color: rgba(255, 246, 243, 0.85) !important; }
+body.light-mode .bg-\[\#060b18\] { background-color: #FFFFFF !important; } /* Keep sidebar/header background white for Linear contrast */
+body.light-mode .bg-slate-900 {
+  background-color: #FFF5F2 !important; /* Premium peach background */
+  border-radius: 1rem !important; /* rounded-2xl */
+  border: 1px solid #FFDCD3 !important;
+  box-shadow: 0 4px 12px rgba(255, 110, 80, 0.04) !important;
+  backdrop-filter: none !important;
+}
+body.light-mode .bg-slate-950 { background-color: #FFF5F2 !important; border-color: #FFDCD3 !important; }
+body.light-mode .bg-slate-800 { background-color: #FFF5F2 !important; border-color: #FFDCD3 !important; }
+body.light-mode .bg-slate-850 { background-color: #FFECE5 !important; border-color: #FFD0C2 !important; }
+
+/* Translucent Backgrounds mapped to Premium Peach Cards */
+body.light-mode .bg-slate-900\/40,
+body.light-mode .bg-slate-900\/60,
+body.light-mode .bg-slate-950\/60,
+body.light-mode .bg-slate-950\/80,
+body.light-mode .bg-slate-950\/95,
+body.light-mode .bg-slate-900\/80 {
+  background-color: #FFF5F2 !important;
+  border-radius: 1rem !important; /* rounded-2xl */
+  border: 1px solid #FFDCD3 !important;
+  box-shadow: 0 4px 12px rgba(255, 110, 80, 0.04) !important;
+  backdrop-filter: none !important;
+}
+
+body.light-mode .bg-slate-800\/40 { background-color: #FFECE5 !important; border-color: #FFD0C2 !important; }
+body.light-mode .bg-slate-850\/40 { background-color: #FFECE5 !important; border-color: #FFD0C2 !important; }
+body.light-mode .bg-slate-950\/40 { background-color: #FFECE5 !important; border-color: #FFD0C2 !important; }
+body.light-mode .bg-slate-800\/80 { background-color: #FFECE5 !important; border-color: #FFD0C2 !important; }
+body.light-mode .bg-slate-900\/40 { background-color: #FFF5F2 !important; border-color: #FFDCD3 !important; }
+body.light-mode .bg-slate-900\/50 { background-color: #FFF5F2 !important; border-color: #FFDCD3 !important; }
+body.light-mode .bg-slate-800\/20 { background-color: #FFECE5 !important; border-color: #FFD0C2 !important; }
+
+/* Notice and assignment inner cards */
+body.light-mode .bg-slate-900\/20 {
+  background-color: #FFECE5 !important;
+  border-radius: 0.75rem !important; /* rounded-xl */
+  border: 1px solid #FFD0C2 !important;
+  box-shadow: 0 1px 2px 0 rgba(255, 110, 80, 0.02) !important;
+}
+
+/* Text color overrides */
+body.light-mode .text-white { color: #111827 !important; }
+body.light-mode .text-slate-50 { color: #111827 !important; }
+body.light-mode .text-slate-100 { color: #111827 !important; }
+body.light-mode .text-slate-200 { color: #111827 !important; }
+body.light-mode .text-slate-300 { color: #111827 !important; }
+body.light-mode .text-slate-305 { color: #111827 !important; }
+body.light-mode .text-slate-350 { color: #6B7280 !important; }
+body.light-mode .text-slate-400 { color: #6B7280 !important; }
+body.light-mode .text-slate-450 { color: #6B7280 !important; }
+body.light-mode .text-slate-500 { color: #9CA3AF !important; }
+
+body.light-mode .text-gray-50 { color: #111827 !important; }
+body.light-mode .text-gray-100 { color: #111827 !important; }
+body.light-mode .text-gray-200 { color: #111827 !important; }
+body.light-mode .text-gray-300 { color: #111827 !important; }
+body.light-mode .text-gray-400 { color: #6B7280 !important; }
+body.light-mode .text-gray-500 { color: #9CA3AF !important; }
+
+/* Highlight/Accent Colors - Primary Accent #4F46E5 & Secondary Accent #2563EB */
+body.light-mode .text-blue-400 { color: #2563EB !important; }
+body.light-mode .text-blue-300 { color: #4F46E5 !important; }
+body.light-mode .text-blue-200 { color: #4F46E5 !important; }
+body.light-mode .text-indigo-400 { color: #4F46E5 !important; }
+body.light-mode .text-indigo-300 { color: #4F46E5 !important; }
+body.light-mode .text-indigo-200 { color: #4F46E5 !important; }
+
+/* Status Colors */
+body.light-mode .text-rose-450 { color: #EF4444 !important; }
+body.light-mode .text-rose-400 { color: #EF4444 !important; }
+body.light-mode .text-rose-500 { color: #EF4444 !important; }
+body.light-mode .text-emerald-400 { color: #22C55E !important; }
+body.light-mode .text-emerald-500 { color: #22C55E !important; }
+body.light-mode .text-yellow-400 { color: #F59E0B !important; }
+
+/* Sidebar Active round highlight with soft peach background */
+body.light-mode .bg-slate-900.text-white {
+  background-color: #FFECE5 !important; /* Soft peach */
+  color: #C2410C !important; /* Dark peach / rust orange text */
+  border-color: transparent !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+  ring: none !important;
+}
+body.light-mode .bg-slate-900.text-white span, 
+body.light-mode .bg-slate-900.text-white svg {
+  color: #C2410C !important;
+}
+
+/* Sidebar hover transitions */
+body.light-mode .hover\:bg-slate-900\/60:hover {
+  background-color: #F9FAFB !important;
+  color: #111827 !important;
+}
+body.light-mode .hover\:bg-slate-900\/60:hover span,
+body.light-mode .hover\:bg-slate-900\/60:hover svg {
+  color: #111827 !important;
+}
+body.light-mode .text-slate-400 span,
+body.light-mode .text-slate-400 svg {
+  color: #6B7280 !important;
+}
+
+/* Buttons */
+body.light-mode .bg-blue-600 {
+  background-color: #2563EB !important;
+  color: #FFFFFF !important;
+}
+body.light-mode .hover\:bg-blue-500:hover {
+  background-color: #1D4ED8 !important;
+}
+body.light-mode .bg-\[\#4f46e5\] {
+  background-color: #4F46E5 !important;
+  color: #FFFFFF !important;
+}
+body.light-mode .hover\:bg-indigo-500:hover {
+  background-color: #4338CA !important;
+}
+
+/* Secondary Button (White / Light gray border) */
+body.light-mode .bg-slate-800 {
+  background-color: #FFFFFF !important;
+  border: 1px solid #E5E7EB !important;
+  color: #111827 !important;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+}
+body.light-mode .hover\:bg-slate-700:hover {
+  background-color: #F9FAFB !important;
+  border-color: #D1D5DB !important;
+}
+body.light-mode .hover\:bg-slate-800\/80:hover {
+  background-color: #F9FAFB !important;
+}
+
+/* Logout Button (Subtle Red border / Soft background) */
+body.light-mode .bg-rose-950\/20 {
+  background-color: #FFFFFF !important;
+  border: 1px solid #FCA5A5 !important;
+  color: #EF4444 !important;
+}
+body.light-mode .bg-rose-950\/20:hover {
+  background-color: #FEF2F2 !important;
+  border-color: #EF4444 !important;
+  color: #EF4444 !important;
+}
+
+/* Borders overrides */
+body.light-mode .border-slate-800 { border-color: #E5E7EB !important; }
+body.light-mode .border-slate-850 { border-color: #E5E7EB !important; }
+body.light-mode .border-slate-700 { border-color: #E5E7EB !important; }
+body.light-mode .border-slate-800\/80 { border-color: rgba(229, 231, 235, 0.8) !important; }
+body.light-mode .border-slate-850\/80 { border-color: rgba(229, 231, 235, 0.8) !important; }
+body.light-mode .border-slate-700\/50 { border-color: rgba(229, 231, 235, 0.5) !important; }
+body.light-mode .border-slate-900 { border-color: #E5E7EB !important; }
+
+/* Form inputs & options */
+body.light-mode input, body.light-mode select, body.light-mode textarea {
+  background-color: #FFFFFF !important;
+  color: #111827 !important;
+  border: 1px solid #E5E7EB !important;
+  border-radius: 0.75rem !important; /* rounded-xl */
+}
+body.light-mode input:focus, body.light-mode select:focus, body.light-mode textarea:focus {
+  border-color: #2563EB !important;
+  outline: none !important;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1) !important;
+}
+body.light-mode option {
+  background-color: #FFFFFF !important;
+  color: #111827 !important;
+}
+body.light-mode .placeholder-slate-400::placeholder {
+  color: #9CA3AF !important;
+}
+
+/* Badges override to soft pastel colors */
+body.light-mode .bg-red-500\/5 {
+  background-color: #FEE2E2 !important;
+  border-color: #FCA5A5 !important;
+  color: #EF4444 !important;
+}
+body.light-mode .bg-amber-500\/5 {
+  background-color: #FEF3C7 !important;
+  border-color: #FCD34D !important;
+  color: #D97706 !important;
+}
+body.light-mode .bg-blue-500\/5 {
+  background-color: #DBEAFE !important;
+  border-color: #93C5FD !important;
+  color: #2563EB !important;
+}
+body.light-mode .bg-emerald-500\/5 {
+  background-color: #D1FAE5 !important;
+  border-color: #6EE7B7 !important;
+  color: #22C55E !important;
+}
+body.light-mode .bg-emerald-500\/10 {
+  background-color: #D1FAE5 !important;
+  border-color: #6EE7B7 !important;
+  color: #22C55E !important;
+}
+body.light-mode .bg-amber-500\/10 {
+  background-color: #FEF3C7 !important;
+  border-color: #FCD34D !important;
+  color: #D97706 !important;
+}
+body.light-mode .bg-blue-500\/10 {
+  background-color: #DBEAFE !important;
+  border-color: #93C5FD !important;
+  color: #2563EB !important;
+}
+
+/* AI Button styling override */
+body.light-mode button.fixed.bottom-6.right-6.z-50 {
+  background-image: linear-gradient(to right, #4F46E5, #2563EB) !important;
+  border-radius: 9999px !important;
+  box-shadow: 0 10px 15px -3px rgba(79, 70, 229, 0.3), 0 4px 6px -4px rgba(79, 70, 229, 0.3) !important;
+  border: none !important;
+}
+body.light-mode button.fixed.bottom-6.right-6.z-50:hover {
+  background-image: linear-gradient(to right, #4338CA, #1D4ED8) !important;
+  box-shadow: 0 20px 25px -5px rgba(79, 70, 229, 0.4), 0 8px 10px -6px rgba(79, 70, 229, 0.4) !important;
+  transform: translateY(-2px) !important;
+}
+
+/* Welcome Section custom peach gradient override */
+body.light-mode .bg-gradient-to-r.from-slate-900 {
+  background-image: linear-gradient(135deg, #FFF0EC 0%, #FFECE5 100%) !important;
+  border-color: #FFD0C2 !important;
+  border-radius: 1.5rem !important; /* rounded-3xl */
+  box-shadow: 0 1px 3px 0 rgba(255, 110, 80, 0.05) !important;
+}
+body.light-mode .bg-gradient-to-r.from-slate-900 span,
+body.light-mode .bg-gradient-to-r.from-slate-900 h1,
+body.light-mode .bg-gradient-to-r.from-slate-900 p {
+  color: #C2410C !important;
+}
+body.light-mode .bg-gradient-to-r.from-slate-900 .text-blue-400 {
+  color: #EA580C !important;
+  background-color: rgba(255, 110, 80, 0.08) !important;
+  border-color: rgba(255, 110, 80, 0.2) !important;
+}
+body.light-mode .bg-gradient-to-r.from-slate-900 svg {
+  color: #EA580C !important;
+  opacity: 0.3 !important;
+}
+
+/* Peach color theme for assignments page/section in light mode */
+body.light-mode .assignments-page .bg-slate-900\/50,
+body.light-mode .assignments-page .bg-slate-900\/60,
+body.light-mode .assignments-page .bg-slate-900\/40,
+body.light-mode .assignments-page .bg-slate-900,
+body.light-mode .assignments-page .bg-slate-950,
+body.light-mode .assignments-page .bg-slate-800 {
+  background-color: #FFF5F2 !important; /* Soft peach */
+  border-color: #FFDCD3 !important;
+  box-shadow: 0 4px 12px rgba(255, 110, 80, 0.04) !important;
+}
+body.light-mode .assignments-page .bg-slate-950\/50,
+body.light-mode .assignments-page .bg-slate-950\/40,
+body.light-mode .assignments-page .bg-slate-950\/60,
+body.light-mode .assignments-page .bg-slate-900\/20 {
+  background-color: #FFECE5 !important; /* Slightly deeper peach accent */
+  border-color: #FFD0C2 !important;
+}
+body.light-mode .assignments-page .hover\:border-slate-700\/60:hover,
+body.light-mode .assignments-page .hover\:border-slate-700\/80:hover {
+  border-color: #FFA48E !important;
+}
+
+/* Ensure maximum text visibility on all pages */
+body.light-mode .text-slate-600,
+body.light-mode .text-slate-700,
+body.light-mode .text-slate-800 {
+  color: #111827 !important;
+}
+body.light-mode .text-gray-600,
+body.light-mode .text-gray-700,
+body.light-mode .text-gray-800 {
+  color: #111827 !important;
+}
+body.light-mode .text-slate-650,
+body.light-mode .text-slate-550 {
+  color: #6B7280 !important;
+}
+
+/* Settings page and select dropdowns active/selected option overrides */
+body.light-mode .settings-page .bg-blue-600,
+body.light-mode .settings-page .bg-indigo-600,
+body.light-mode select option:checked {
+  background-color: #FFECE5 !important;
+  border-color: #FFD0C2 !important;
+  color: #C2410C !important;
+  box-shadow: 0 4px 12px rgba(255, 110, 80, 0.08) !important;
+}
+
+/* AI Assistant Floating Button & Chat Box Peach styling overrides */
+body.light-mode button.fixed.bottom-6.right-6.z-50 {
+  background-image: linear-gradient(to right, #C2410C, #EA580C) !important;
+  box-shadow: 0 10px 15px -3px rgba(234, 88, 12, 0.3), 0 4px 6px -4px rgba(234, 88, 12, 0.3) !important;
+}
+body.light-mode button.fixed.bottom-6.right-6.z-50:hover {
+  background-image: linear-gradient(to right, #A83A09, #C2410C) !important;
+  box-shadow: 0 20px 25px -5px rgba(234, 88, 12, 0.4), 0 8px 10px -6px rgba(234, 88, 12, 0.4) !important;
+}
+
+/* AI Chat Popup Container overrides */
+body.light-mode div.fixed.bottom-6.right-6.w-96 {
+  background-color: #FFFFFF !important;
+  border: 1px solid #E5E7EB !important;
+  border-radius: 1.5rem !important; /* Keep it as a beautiful rounded rectangle */
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04) !important;
+}
+body.light-mode .fixed.bottom-6.right-6.w-96 .bg-slate-900\/60 {
+  background-color: #FFF6F3 !important; /* Light peach header */
+  border-color: #E5E7EB !important;
+}
+body.light-mode .fixed.bottom-6.right-6.w-96 .bg-blue-600 {
+  background-color: #FFECE5 !important; /* Peach bubble for user message */
+  color: #C2410C !important; /* Rust text */
+  border: 1px solid #FFD0C2 !important;
+  border-radius: 1rem 1rem 0 1rem !important;
+  box-shadow: 0 2px 4px rgba(255, 110, 80, 0.04) !important;
+}
+body.light-mode .fixed.bottom-6.right-6.w-96 .bg-blue-500\/10 {
+  background-color: #FFECE5 !important;
+  border-color: #FFD0C2 !important;
+  color: #C2410C !important;
+}
+body.light-mode .fixed.bottom-6.right-6.w-96 .text-white {
+  color: #C2410C !important;
+}
+body.light-mode .fixed.bottom-6.right-6.w-96 .text-indigo-400,
+body.light-mode .fixed.bottom-6.right-6.w-96 .text-blue-400,
+body.light-mode .fixed.bottom-6.right-6.w-96 .text-blue-450 {
+  color: #C2410C !important;
+}
+body.light-mode .fixed.bottom-6.right-6.w-96 .bg-gradient-to-r.from-blue-600.to-indigo-600 {
+  background-image: linear-gradient(to right, #C2410C, #EA580C) !important;
+  color: #FFFFFF !important;
+}
+body.light-mode .fixed.bottom-6.right-6.w-96 .bg-slate-950 {
+  background-color: #FFFFFF !important;
+  border-color: #E5E7EB !important;
+}
+body.light-mode .fixed.bottom-6.right-6.w-96 input {
+  background-color: #FFF6F3 !important;
+  color: #111827 !important;
+  border: 1px solid #E5E7EB !important;
+}
